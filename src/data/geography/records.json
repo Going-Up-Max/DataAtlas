@@ -1,0 +1,164 @@
+{
+  "categories": [
+    {
+      "id": "mountains",
+      "title": "Highest mountains",
+      "description": "The ten highest peaks above mean sea level.",
+      "unit": "m",
+      "definitionNote": "Height above mean sea level. Measured from base to summit, Mauna Kea is taller than Everest, and Chimborazo's summit is the farthest point from Earth's centre. Those are different definitions.",
+      "source": { "name": "Encyclopaedia Britannica; national survey of Nepal and China (2020) for Everest", "url": "https://www.britannica.com/place/Mount-Everest", "license": "Facts cited; compilation is DataAtlas's own" },
+      "dataYear": 2020,
+      "entries": [
+        { "name": "Mount Everest", "value": 8848.86, "location": "Nepal / China" },
+        { "name": "K2", "value": 8611, "location": "Pakistan / China" },
+        { "name": "Kangchenjunga", "value": 8586, "location": "Nepal / India" },
+        { "name": "Lhotse", "value": 8516, "location": "Nepal / China" },
+        { "name": "Makalu", "value": 8485, "location": "Nepal / China" },
+        { "name": "Cho Oyu", "value": 8188, "location": "Nepal / China" },
+        { "name": "Dhaulagiri I", "value": 8167, "location": "Nepal" },
+        { "name": "Manaslu", "value": 8163, "location": "Nepal" },
+        { "name": "Nanga Parbat", "value": 8126, "location": "Pakistan" },
+        { "name": "Annapurna I", "value": 8091, "location": "Nepal" }
+      ]
+    },
+    {
+      "id": "rivers",
+      "title": "Longest rivers",
+      "description": "Commonly cited river lengths.",
+      "unit": "km",
+      "definitionNote": "River length depends on where you decide the source and mouth are, so published figures differ. The Nile and the Amazon are routinely swapped for first place; some measurements put the Amazon near 6,990 km. Treat these as approximate.",
+      "disputed": true,
+      "source": { "name": "Encyclopaedia Britannica and national hydrological surveys", "url": "https://www.britannica.com/science/river", "license": "Facts cited; compilation is DataAtlas's own" },
+      "dataYear": 2023,
+      "entries": [
+        { "name": "Nile", "value": 6650, "location": "Northeast Africa" },
+        { "name": "Amazon", "value": 6400, "location": "South America", "note": "Some surveys give about 6,990 km." },
+        { "name": "Yangtze", "value": 6300, "location": "China" },
+        { "name": "Mississippi–Missouri", "value": 6275, "location": "United States" },
+        { "name": "Yenisei–Angara–Selenga", "value": 5539, "location": "Mongolia / Russia" },
+        { "name": "Yellow River", "value": 5464, "location": "China" },
+        { "name": "Ob–Irtysh", "value": 5410, "location": "Russia / Kazakhstan / China" },
+        { "name": "Paraná–Río de la Plata", "value": 4880, "location": "South America" },
+        { "name": "Congo", "value": 4700, "location": "Central Africa" },
+        { "name": "Amur–Argun", "value": 4444, "location": "Russia / China" }
+      ]
+    },
+    {
+      "id": "islands",
+      "title": "Largest islands",
+      "description": "The ten largest islands by area. Continents are not counted as islands.",
+      "unit": "km²",
+      "definitionNote": "Australia is treated as a continent, not an island. Greenland's figure covers the whole island including its ice sheet.",
+      "source": { "name": "Encyclopaedia Britannica; compiled island lists", "url": "https://www.britannica.com/topic/list-of-islands-by-area-2051026", "license": "Facts cited; compilation is DataAtlas's own" },
+      "dataYear": 2023,
+      "entries": [
+        { "name": "Greenland", "value": 2130800, "location": "North Atlantic / Arctic" },
+        { "name": "New Guinea", "value": 785753, "location": "Indonesia / Papua New Guinea" },
+        { "name": "Borneo", "value": 748168, "location": "Indonesia / Malaysia / Brunei" },
+        { "name": "Madagascar", "value": 587713, "location": "Madagascar" },
+        { "name": "Baffin Island", "value": 507451, "location": "Canada" },
+        { "name": "Sumatra", "value": 443066, "location": "Indonesia" },
+        { "name": "Honshu", "value": 225800, "location": "Japan" },
+        { "name": "Victoria Island", "value": 217291, "location": "Canada" },
+        { "name": "Great Britain", "value": 209331, "location": "United Kingdom" },
+        { "name": "Ellesmere Island", "value": 196236, "location": "Canada" }
+      ]
+    },
+    {
+      "id": "lakes",
+      "title": "Largest lakes",
+      "description": "The ten largest lakes by surface area.",
+      "unit": "km²",
+      "definitionNote": "The Caspian Sea is a saltwater body fully enclosed by land. Whether it is a 'lake' or a 'sea' is a matter of definition; it is listed here as the largest enclosed inland body of water. Figures are approximate and fluctuate with water levels.",
+      "disputed": true,
+      "source": { "name": "Encyclopaedia Britannica; USGS", "url": "https://www.britannica.com/science/lake", "license": "Facts cited; compilation is DataAtlas's own" },
+      "dataYear": 2023,
+      "entries": [
+        { "name": "Caspian Sea", "value": 371000, "location": "Central Asia / Europe", "note": "Saltwater; 'lake' versus 'sea' is a definitional question." },
+        { "name": "Lake Superior", "value": 82100, "location": "USA / Canada" },
+        { "name": "Lake Victoria", "value": 59947, "location": "Uganda / Kenya / Tanzania" },
+        { "name": "Lake Huron", "value": 59600, "location": "USA / Canada" },
+        { "name": "Lake Michigan", "value": 58000, "location": "United States" },
+        { "name": "Lake Tanganyika", "value": 32600, "location": "East / Central Africa" },
+        { "name": "Lake Baikal", "value": 31722, "location": "Russia" },
+        { "name": "Great Bear Lake", "value": 31153, "location": "Canada" },
+        { "name": "Lake Malawi", "value": 29600, "location": "Malawi / Mozambique / Tanzania" },
+        { "name": "Great Slave Lake", "value": 28568, "location": "Canada" }
+      ]
+    },
+    {
+      "id": "deserts",
+      "title": "Largest deserts",
+      "description": "The ten largest deserts by area.",
+      "unit": "km²",
+      "definitionNote": "A desert is defined by low precipitation (under about 250 mm a year), not heat. That is why the cold, dry Antarctic and Arctic regions rank first and second. Boundaries are approximate.",
+      "source": { "name": "Encyclopaedia Britannica; NSIDC for polar regions", "url": "https://www.britannica.com/science/desert", "license": "Facts cited; compilation is DataAtlas's own" },
+      "dataYear": 2023,
+      "entries": [
+        { "name": "Antarctic Desert", "value": 14200000, "location": "Antarctica" },
+        { "name": "Arctic Desert", "value": 13900000, "location": "Arctic" },
+        { "name": "Sahara", "value": 9200000, "location": "North Africa" },
+        { "name": "Arabian Desert", "value": 2330000, "location": "Arabian Peninsula" },
+        { "name": "Gobi", "value": 1295000, "location": "Mongolia / China" },
+        { "name": "Kalahari", "value": 930000, "location": "Southern Africa" },
+        { "name": "Patagonian Desert", "value": 670000, "location": "Argentina / Chile" },
+        { "name": "Syrian Desert", "value": 520000, "location": "Middle East" },
+        { "name": "Great Basin Desert", "value": 492000, "location": "United States" },
+        { "name": "Great Victoria Desert", "value": 424000, "location": "Australia" }
+      ]
+    },
+    {
+      "id": "oceans",
+      "title": "Largest oceans",
+      "description": "The world's five oceans by area.",
+      "unit": "million km²",
+      "definitionNote": "The Southern Ocean was formally recognised as a fifth ocean by National Geographic in 2021; other bodies still count four. Boundaries between oceans are conventions.",
+      "source": { "name": "CIA World Factbook — Oceans", "url": "https://www.cia.gov/the-world-factbook/oceans/", "license": "Public domain" },
+      "dataYear": 2023,
+      "entries": [
+        { "name": "Pacific Ocean", "value": 165.25 },
+        { "name": "Atlantic Ocean", "value": 106.46 },
+        { "name": "Indian Ocean", "value": 70.56 },
+        { "name": "Southern Ocean", "value": 21.96 },
+        { "name": "Arctic Ocean", "value": 15.56 }
+      ]
+    },
+    {
+      "id": "ocean-depths",
+      "title": "Deepest ocean points",
+      "description": "The deepest known point in each ocean, rounded to the nearest 100 m.",
+      "unit": "m",
+      "definitionNote": "Seafloor depth is measured by sonar and published values vary by survey, sometimes by hundreds of metres. These figures are deliberately rounded; treat them as approximate.",
+      "source": { "name": "NOAA Ocean Exploration; General Bathymetric Chart of the Oceans", "url": "https://oceanexplorer.noaa.gov/", "license": "Public domain (NOAA); compilation is DataAtlas's own" },
+      "dataYear": 2023,
+      "entries": [
+        { "name": "Challenger Deep, Mariana Trench (Pacific)", "value": 10900 },
+        { "name": "Puerto Rico Trench (Atlantic)", "value": 8400 },
+        { "name": "South Sandwich Trench (Southern)", "value": 7400 },
+        { "name": "Java Trench (Indian)", "value": 7300 },
+        { "name": "Molloy Deep (Arctic)", "value": 5600 }
+      ]
+    },
+    {
+      "id": "smallest-countries",
+      "title": "Smallest countries",
+      "description": "The ten smallest sovereign states by area.",
+      "unit": "km²",
+      "definitionNote": "Counts sovereign states and the Holy See (Vatican City). Dependent territories such as Gibraltar or Macau are not sovereign states and are not included.",
+      "source": { "name": "CIA World Factbook", "url": "https://www.cia.gov/the-world-factbook/field/area/", "license": "Public domain" },
+      "dataYear": 2023,
+      "entries": [
+        { "name": "Vatican City", "value": 0.44, "location": "Europe" },
+        { "name": "Monaco", "value": 2.02, "location": "Europe" },
+        { "name": "Nauru", "value": 21, "location": "Oceania" },
+        { "name": "Tuvalu", "value": 26, "location": "Oceania" },
+        { "name": "San Marino", "value": 61, "location": "Europe" },
+        { "name": "Liechtenstein", "value": 160, "location": "Europe" },
+        { "name": "Marshall Islands", "value": 181, "location": "Oceania" },
+        { "name": "Saint Kitts and Nevis", "value": 261, "location": "Caribbean" },
+        { "name": "Maldives", "value": 298, "location": "Indian Ocean" },
+        { "name": "Malta", "value": 316, "location": "Europe" }
+      ]
+    }
+  ]
+}

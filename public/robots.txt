@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# The sitemap URL is written by scripts/postbuild.mjs using SITE_URL.

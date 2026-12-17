@@ -1,0 +1,27 @@
+{
+  "dataset": {
+    "id": "world-totals",
+    "name": "World totals",
+    "description": "Headline totals for the planet used as context throughout DataAtlas.",
+    "sourceName": "UN World Population Prospects 2022 (population); CIA World Factbook (areas)",
+    "sourceUrl": "https://www.cia.gov/the-world-factbook/countries/world/",
+    "license": "CC BY 3.0 IGO (UN); public domain (CIA World Factbook)",
+    "dataYear": 2023,
+    "unit": "see individual fields",
+    "lastVerified": null,
+    "methodology": "Population is the UN mid-year estimate. Areas are the Factbook's rounded figures for the whole planet.",
+    "missingValueHandling": "Not applicable: every field is present.",
+    "status": "provisional"
+  },
+  "populationMillions": 8045.3,
+  "surfaceAreaKm2": 510072000,
+  "landAreaKm2": 148940000,
+  "waterAreaKm2": 361132000,
+  "highestPointM": 8848.86,
+  "earthEquatorialCircumferenceKm": 40075,
+  "moonDistanceKm": 384400,
+  "sunDistanceKm": 149597870.7,
+  "lightYearKm": 9460730472580.8,
+  "speedOfLightKmPerS": 299792.458,
+  "ageOfUniverseSeconds": 4.35e17
+}

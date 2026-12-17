@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "id": "planets",
+    "name": "Planetary fact sheet (selected values)",
+    "description": "Radius, surface gravity and mean distance from the Sun for the eight planets.",
+    "sourceName": "NASA Goddard Space Flight Center — Planetary Fact Sheet",
+    "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "license": "NASA content is generally not subject to copyright in the United States",
+    "dataYear": 2024,
+    "unit": "see individual fields",
+    "lastVerified": null,
+    "methodology": "Mean volumetric radius, equatorial surface gravity and semi-major axis. Values are rounded and are reference constants, not real-time positions.",
+    "missingValueHandling": "Not applicable.",
+    "status": "provisional"
+  },
+  "planets": [
+    { "id": "mercury", "name": "Mercury", "radiusKm": 2439.7, "gravityMs2": 3.70, "distanceAu": 0.387 },
+    { "id": "venus", "name": "Venus", "radiusKm": 6051.8, "gravityMs2": 8.87, "distanceAu": 0.723 },
+    { "id": "earth", "name": "Earth", "radiusKm": 6371.0, "gravityMs2": 9.80, "distanceAu": 1.0 },
+    { "id": "mars", "name": "Mars", "radiusKm": 3389.5, "gravityMs2": 3.71, "distanceAu": 1.524 },
+    { "id": "jupiter", "name": "Jupiter", "radiusKm": 69911, "gravityMs2": 24.79, "distanceAu": 5.203 },
+    { "id": "saturn", "name": "Saturn", "radiusKm": 58232, "gravityMs2": 10.44, "distanceAu": 9.537 },
+    { "id": "uranus", "name": "Uranus", "radiusKm": 25362, "gravityMs2": 8.87, "distanceAu": 19.19 },
+    { "id": "neptune", "name": "Neptune", "radiusKm": 24622, "gravityMs2": 11.15, "distanceAu": 30.07 }
+  ]
+}

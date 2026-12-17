@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DataAtlas — Understand the World. Discover the Unexpected.</title>
+    <meta name="description" content="Explore the world through data, patterns, comparisons and imagination. Compare countries, run What-If experiments, and make enormous numbers understandable." />
+    <meta name="theme-color" content="#050b1a" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="canonical" href="" id="canonical-link" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DataAtlas" />
+    <meta property="og:title" content="DataAtlas — Understand the World. Discover the Unexpected." />
+    <meta property="og:description" content="Explore the world through data, patterns, comparisons and imagination." />
+    <meta name="twitter:card" content="summary" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "DataAtlas",
+        "description": "Explore the world through data, patterns, comparisons and imagination.",
+        "inLanguage": "en"
+      }
+    </script>
+
+    <!-- Apply the saved theme before first paint to avoid a flash. -->
+    <script>
+      (function () {
+        try {
+          var t = JSON.parse(localStorage.getItem('da:theme') || '"dark"');
+          if (t === 'system') t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>DataAtlas is an interactive data site and needs JavaScript. It uses no trackers and no external services.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

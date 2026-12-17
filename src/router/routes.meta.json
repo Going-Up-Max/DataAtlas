@@ -1,0 +1,20 @@
+[
+  { "path": "/", "title": "DataAtlas — Understand the World. Discover the Unexpected.", "description": "Explore the world through data, patterns, comparisons and imagination. Compare countries, run What-If experiments and make enormous numbers understandable.", "indexable": true },
+  { "path": "/compare", "title": "World Compare — compare countries side by side | DataAtlas", "description": "Compare up to five countries on population, area, density, urbanization, internet use and GDP, with sources and data years for every number.", "indexable": true },
+  { "path": "/what-if", "title": "What If Engine — hypothetical world experiments | DataAtlas", "description": "Run clearly labelled mathematical thought experiments: double every population, equalize density, or fit the world into one city.", "indexable": true },
+  { "path": "/big-numbers", "title": "Big Numbers Lab — see millions, billions and trillions | DataAtlas", "description": "Turn enormous numbers into dots, durations, distances, areas and storage sizes you can picture. Enter your own number.", "indexable": true },
+  { "path": "/records", "title": "World Records — mountains, rivers, islands, countries and more | DataAtlas", "description": "Sortable, searchable world rankings with each definition and data source spelled out.", "indexable": true },
+  { "path": "/search", "title": "Search | DataAtlas", "description": "Search countries, rankings, discoveries and tools across DataAtlas.", "indexable": false },
+  { "path": "/favorites", "title": "Your favorites | DataAtlas", "description": "Discoveries you saved on this device.", "indexable": false },
+  { "path": "/world-pulse", "title": "World Pulse (coming soon) | DataAtlas", "description": "An interactive globe of global patterns. Not built yet.", "indexable": false },
+  { "path": "/time-machine", "title": "Time Machine (coming soon) | DataAtlas", "description": "Historical population and urbanization over time. Not built yet.", "indexable": false },
+  { "path": "/human-story", "title": "Human Story (coming soon) | DataAtlas", "description": "Humanity's journey told with data. Not built yet.", "indexable": false },
+  { "path": "/earth-space", "title": "Earth & Space (coming soon) | DataAtlas", "description": "Solar system and planet comparisons. Not built yet.", "indexable": false },
+  { "path": "/stories", "title": "Data Stories (coming soon) | DataAtlas", "description": "Interactive long-form data stories. Not built yet.", "indexable": false },
+  { "path": "/about", "title": "About DataAtlas", "description": "What DataAtlas is, how it is built, and the rules it follows: no paid APIs, no tracking, no invented statistics.", "indexable": true },
+  { "path": "/data-sources", "title": "Data sources and verification status | DataAtlas", "description": "Every dataset in DataAtlas with its source, licence, data year, methodology and verification status.", "indexable": true },
+  { "path": "/methodology", "title": "Methodology | DataAtlas", "description": "How DataAtlas rounds, derives, ranks and labels its numbers.", "indexable": true },
+  { "path": "/privacy", "title": "Privacy | DataAtlas", "description": "DataAtlas has no accounts, no analytics and no tracking. Favorites stay in your browser.", "indexable": true },
+  { "path": "/terms", "title": "Terms of use | DataAtlas", "description": "Terms for using DataAtlas.", "indexable": true },
+  { "path": "/contact", "title": "Contact | DataAtlas", "description": "How to report a data error or suggest an improvement.", "indexable": true }
+]

@@ -1,0 +1,24 @@
+{
+  "dataset": {
+    "id": "reference-areas",
+    "name": "Reference areas for the What If Engine",
+    "description": "Administrative areas used as the 'one city' container in the What If Engine, with their current resident populations for comparison.",
+    "sourceName": "US Census Bureau (Texas, New York City), UK Office for National Statistics (Greater London), Statistics Bureau of Japan (Tokyo)",
+    "sourceUrl": "https://www.census.gov/",
+    "license": "Official statistics; attribution given",
+    "dataYear": "2020–2021 census years",
+    "unit": "km² and people",
+    "lastVerified": null,
+    "methodology": "Areas are land areas of the administrative unit, not of the wider metropolitan region. Populations are the most recent full census counts, rounded. These are not directly comparable with the UN 2023 estimates used for countries.",
+    "missingValueHandling": "Not applicable.",
+    "status": "provisional"
+  },
+  "areas": [
+    { "id": "texas", "name": "Texas", "areaKm2": 695662, "population": 29145505 },
+    { "id": "iceland", "name": "Iceland", "areaKm2": 103000, "population": 375000 },
+    { "id": "tokyo", "name": "Tokyo Metropolis", "areaKm2": 2194, "population": 14047594 },
+    { "id": "london", "name": "Greater London", "areaKm2": 1572, "population": 8799728 },
+    { "id": "nyc", "name": "New York City", "areaKm2": 778, "population": 8804190 },
+    { "id": "singapore", "name": "Singapore", "areaKm2": 734, "population": 6000000 }
+  ]
+}
